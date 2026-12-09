@@ -24,16 +24,6 @@ I build **production systems, distributed infrastructure, AI-native products, an
 - **Open Source Contributor · [OWASP Nest](https://github.com/OWASP/Nest)** contributing to an open-source platform within the OWASP ecosystem
 - **Full Stack Developer Intern · WebSpace IN** built and shipped full-stack web applications across frontend and backend systems
 
-### Projects
-
-- **[Rwaft](https://github.com/nios-x/rwaft)** Vercel-style deployment platform that turns Git repos or plain-English prompts into live sites, with **Redis reliable queues, Docker build workers, live SSE logs, and an LLM agent that self-repairs failing builds**
-- **[BeatCode](https://github.com/nios-x/beatcode)** online coding platform with Monaco Editor, isolated code execution workers, and real-time SSE streaming
-- **[Stikkle](https://github.com/nios-x/Stikkle)** AI-powered developer work copilot aggregating GitHub activity and what to work on next
-- **[Dinka](https://github.com/nios-x/dinka)** full-stack social platform with **Next.js, React, Prisma, PostgreSQL, real-time messaging, and voice/video architecture**
-- **[Video Transcoder](https://github.com/nios-x/video-transcoder)** distributed media processing pipeline using **FFmpeg and Redis task queues** for multi-bitrate transcoding
-- **[NAGRIK.AI](https://github.com/nios-x/nagrik)** AI-powered smart-city safety platform with **voice emergency detection, garbage reporting, and accident alerts**
-- **[Rimiacey](https://github.com/nios-x/rimiacey)** RAG-based AI system using **vector embeddings, retrieval, and LLMs** to build contextual knowledge from PDF documents
-- **[Swodito](https://github.com/nios-x/Swodito-Tauri)** — 3D multiplayer game built with **Three.js and WebSockets**, featuring real-time player synchronization, physics, and immersive 3D environments
 
 
 ### Hackathons
