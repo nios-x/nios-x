@@ -1,6 +1,5 @@
 <img width="1280" height="640" alt="ascii-rest-deep-reef" src="https://github.com/user-attachments/assets/2f2a2610-2301-4394-ba07-7b56bcd02acc" />
 
-<img width="1496" height="142" alt="ascii-art-text (1)" src="https://github.com/user-attachments/assets/4122d83f-435e-4037-8691-dc29c5ab7cc9" />
 <table width="100%">
 <tr>
 <td align="left">
@@ -24,11 +23,8 @@ I build **production systems, distributed infrastructure, AI-native products, an
 - **Open Source Contributor · [OWASP Nest](https://github.com/OWASP/Nest)** contributing to an open-source platform within the OWASP ecosystem
 - **Full Stack Developer Intern · WebSpace IN** built and shipped full-stack web applications across frontend and backend systems
 
-<p align="center">
-  <img src="./assets/deep-reef.svg" width="100%" alt="deep reef, in ascii, from ascii.rest" />
-</p>
-<sub>art: <a href="https://ascii.rest/deep-reef/">deep reef</a> by @Shubham, from ascii.rest (MIT)</sub>
 
+<img width="1496" height="142" alt="ascii-art-text (1)" src="https://github.com/user-attachments/assets/4122d83f-435e-4037-8691-dc29c5ab7cc9" />
 ### Hackathons
 - **Design Decode '26 Winner** · 1st Position at IIT (ISM) Dhanbad - UI/UX hackathon
 - **CodeQuest 2026 Winner** · 1st Position at SBU, Ranchi - Problem solving hackathon 
