@@ -22,10 +22,9 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Open Source Contributor** · **[OWASP](https://github.com/OWASP)** · **[25 merged pull requests](https://github.com/search?q=author%3Anios-x+org%3AOWASP+is%3Apr+is%3Amerged&type=pullrequests)** · [CTF-in-a-Box](https://github.com/OWASP/owasp-ctf-in-a-box) (15), [cve-lite-cli](https://github.com/OWASP/cve-lite-cli) (7), [Nest](https://github.com/OWASP/Nest) (3)<br>
 ▸ **Software Development Engineer Intern** · **[CNEAR](https://cnear.ai/)** · January – April 2026 · production engineering and application development<br>
 ▸ **Full Stack Developer Intern** · **WebSpace IN** · June – December 2025 · shipped full-stack web apps across frontend and backend<br>
-▸ **Rank 1** · **BCA, Sarala Birla University** · CGPA **9.29**<br>
 ▸ **Winner** · **Design Decode '26** · Cyber Labs, IIT (ISM) Dhanbad · UI/UX redesign challenge, solved in Figma in 120 minutes<br>
-▸ **Winner** · **CodeQuest 2026** · SBU Coding Club · 1st across the timed MCQ and problem-solving rounds<br>
-▸ **3rd Place** · **Ideathon 2026** · IIC, Sarala Birla University · top 3 of 77 teams with **KrishiX**, a solar-powered AI + IoT pest-risk device for farmers<br>
+▸ **Winner** · **CodeQuest 2026** · SBU Coding Club · 1st problem-solving rounds<br>
+▸ **3rd Place** · **Ideathon 2026** · IIC, Sarala Birla University · top 3 of 77 teams<br>
 <img align="right" width="270" src="https://count.getloli.com/@:nios-x" alt="Profile views" />
 ▸ **Knight** · **[LeetCode](https://leetcode.com/u/soumyajaiswal7708)** · top 25% contest rating · **975+ problems** solved in C++<br>
 ▸ **Finalist** · **Innovate-A-Thon 3.0** · BIT Mesra × Coinbase · **TTREX**, tokenized real estate on ERC-721 and ERC-1155<br>
