@@ -24,7 +24,10 @@ I build **production systems, distributed infrastructure, AI-native products, an
 - **Open Source Contributor · [OWASP Nest](https://github.com/OWASP/Nest)** contributing to an open-source platform within the OWASP ecosystem
 - **Full Stack Developer Intern · WebSpace IN** built and shipped full-stack web applications across frontend and backend systems
 
-
+<p align="center">
+  <img src="./assets/deep-reef.svg" width="100%" alt="deep reef, in ascii, from ascii.rest" />
+</p>
+<sub>art: <a href="https://ascii.rest/deep-reef/">deep reef</a> by @Shubham, from ascii.rest (MIT)</sub>
 
 ### Hackathons
 - **Design Decode '26 Winner** · 1st Position at IIT (ISM) Dhanbad - UI/UX hackathon
