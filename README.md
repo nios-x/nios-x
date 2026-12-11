@@ -34,7 +34,6 @@ I build **production systems, distributed infrastructure, AI-native products, an
 <br clear="right" />
 
 <img width="100%" alt="deep reef, in ascii" src="https://github.com/user-attachments/assets/2f2a2610-2301-4394-ba07-7b56bcd02acc" />
-<p align="right"><sub>art: <a href="https://ascii.rest/deep-reef/">deep reef</a> by @Shubham, from ascii.rest (MIT)</sub></p>
 
 <p align="center">
   <a href="https://holopin.io/@niosx">
