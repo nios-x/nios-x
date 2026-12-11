@@ -33,15 +33,11 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Top 30** · **CaseBlitz 2026** · Concetto '26, IIT (ISM) Dhanbad · product & consulting case competition<br>
 ▸ **Supercontributor** · **Hacktoberfest 2025** · merged PRs to DevUI and Profocto<br>
 ▸ **Shipped** · **[Stikkle](https://github.com/nios-x/Stikkle)** · WeMakeDevs Hackathon · AI engineering-intelligence layer for repos, PRs, issues and developer activity<br>
-
-<br clear="right" />
-
-<img width="100%" alt="deep reef, in ascii" src="https://github.com/user-attachments/assets/2f2a2610-2301-4394-ba07-7b56bcd02acc" />
-<p align="right"><sub>art: <a href="https://ascii.rest/deep-reef/">deep reef</a> by @Shubham, from ascii.rest (MIT)</sub></p>
-
 ▸ **Creator** · **[Orza](https://orza.rwaft.live/)** · component library powering Rwaft<br>
 ▸ **Cohort 2** · **H.E.R. DAO Rust School** · June – August 2026<br>
 
+<br clear="right" />
+<img width="100%" alt="deep reef, in ascii" src="https://github.com/user-attachments/assets/2f2a2610-2301-4394-ba07-7b56bcd02acc" />
 <p align="center">
   <a href="https://holopin.io/@niosx">
     <img src="https://holopin.me/niosx" alt="Holopin Badges" />
