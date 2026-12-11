@@ -1,5 +1,6 @@
 <img width="1280" height="640" alt="ascii-rest-deep-reef" src="https://github.com/user-attachments/assets/2f2a2610-2301-4394-ba07-7b56bcd02acc" />
 
+<img width="1496" height="142" alt="ascii-art-text (1)" src="https://github.com/user-attachments/assets/4122d83f-435e-4037-8691-dc29c5ab7cc9" />
 <table width="100%">
 <tr>
 <td align="left">
