@@ -1,4 +1,7 @@
-
+<p align="center">
+  <img src="./assets/deep-reef.svg" width="100%" alt="deep reef, in ascii, from ascii.rest" />
+</p>
+<sub>art: <a href="https://ascii.rest/deep-reef/">deep reef</a> by @Shubham, from ascii.rest (MIT)</sub>
 <img width="1496" height="142" alt="ascii-art-text (1)" src="https://github.com/user-attachments/assets/4122d83f-435e-4037-8691-dc29c5ab7cc9" />
 
 <table width="100%">
