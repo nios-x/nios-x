@@ -30,8 +30,8 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Knight** · **[LeetCode](https://leetcode.com/u/soumyajaiswal7708)** · top 25% contest rating · **975+ problems** solved in C++<br>
 ▸ **Finalist** · **Ranchi Hacks '26** · GDG Ranchi · end-to-end app in a 36-hour sprint<br>
 ▸ **Top 30** · **CaseBlitz 2026** · Concetto '26, IIT (ISM) Dhanbad <br>
-▸ **Finalist** · **Innovate-A-Thon 3.0** · BIT Mesra × Coinbase · East Asia's Biggest Web3 Hackathon<br>
 ▸ **Supercontributor** · **Hacktoberfest 2025** · merged PRs to DevUI and Profocto<br>
+▸ **Finalist** · **Innovate-A-Thon 3.0** · BIT Mesra × Coinbase · East Asia's Biggest Web3 Hackathon<br>
 ▸ **Shipped** · **[Stikkle](https://github.com/nios-x/Stikkle)** · WeMakeDevs Hackathon · AI intelligence layer for repos, PRs, issues and developer activity<br>
 ▸ **Cohort 2** · **H.E.R. DAO Rust School** · June – August 2026<br>
 ▸ **Creator** · **[Drast](https://github.com/nios-x/drast)**· Highly Efficient Database and Key value pair written in Rust. <br>
