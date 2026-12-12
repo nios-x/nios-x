@@ -44,4 +44,6 @@ I build **production systems, distributed infrastructure, AI-native products, an
     <img src="https://holopin.me/niosx" alt="Holopin Badges" />
   </a> -->
 </p>
-"Work so hard that failure becomes unreasonable."
+<p align="center">
+  <strong>"Work so hard that failure becomes unreasonable."</strong>
+</p>
