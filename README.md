@@ -29,7 +29,7 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Winner** · **CodeQuest 2026** · SBU Coding Club · 1st problem-solving rounds<br>
 ▸ **3rd Place** · **Ideathon 2026** · IIC, Sarala Birla University · top 3 of 77 teams<br>
 <img align="right" width="270" src="https://count.getloli.com/@:nios-x" alt="Profile views" />
-▸ **Knight** · **[LeetCode](https://leetcode.com/u/soumyajaiswal7708)** · top 25% contest rating · **975+ problems** solved in C++<br>
+▸ **Knight** · **[LeetCode](https://leetcode.com/u/soumyajaiswal7708)** · top 25% contest rating · **1K+ problems** solved in C++<br>
 ▸ **Finalist** · **Ranchi Hacks '26** · GDG Ranchi · end-to-end app in a 36-hour sprint<br>
 ▸ **Top 30** · **CaseBlitz 2026** · Concetto '26, IIT (ISM) Dhanbad <br>
 ▸ **Supercontributor** · **Hacktoberfest 2025** · merged PRs to DevUI and Profocto<br>
