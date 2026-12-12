@@ -22,7 +22,7 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Creator** · **[Orza](https://orza.rwaft.live/)** · component library powering Rwaft<br>
 ▸ **Creator** · **[Drast](https://github.com/nios-x/drast)**· Highly Efficient Database and Key value pair written in Rust. <br>
 ▸ **Creator** · **[Hxwl](https://github.com/nios-x/hxwl)** · Horizontally scaled real-time WebSocket infrastructure using Kafka, Nginx load balancing  <br>
-▸ **Open Source Contributor** · **[OWASP](https://github.com/OWASP)** · **[25 merged pull requests](https://github.com/search?q=author%3Anios-x+org%3AOWASP+is%3Apr+is%3Amerged&type=pullrequests)** · [CTF-in-a-Box](https://github.com/OWASP/owasp-ctf-in-a-box) (15), [cve-lite-cli](https://github.com/OWASP/cve-lite-cli) (7), [Nest](https://github.com/OWASP/Nest) (3)<br>
+▸ **Open Source Contributor** · **[OWASP](https://github.com/OWASP)** · **[26 merged pull requests](https://github.com/search?q=author%3Anios-x+org%3AOWASP+is%3Apr+is%3Amerged&type=pullrequests)** · [CTF-in-a-Box](https://github.com/OWASP/owasp-ctf-in-a-box) (15), [cve-lite-cli](https://github.com/OWASP/cve-lite-cli) (8), [Nest](https://github.com/OWASP/Nest) (3)<br>
 ▸ **Software Development Engineer Intern** · **[CNEAR](https://cnear.ai/)** · January – April 2026 · production engineering and application development<br>
 ▸ **Full Stack Developer Intern** · **WebSpace IN** · June – December 2025 · shipped full-stack web apps across frontend and backend<br>
 ▸ **Winner** · **Design Decode '26** · Cyber Labs, IIT (ISM) Dhanbad · UI/UX redesign <br>
