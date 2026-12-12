@@ -45,8 +45,7 @@ I build **production systems, distributed infrastructure, AI-native products, an
   </a> -->
 </p>
 <p align="center">
-  <strong><em>"Do so much work that it would be unreasonable<br>
+  <strong><em>"Do so much work that it would be unreasonable 
   for you to not be successful."</em></strong>
-  <br><br>
   <sub>— ALEX HORMOZI</sub>
 </p>
