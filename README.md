@@ -32,7 +32,7 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Finalist** · **Ranchi Hacks '26** · GDG Ranchi · end-to-end app in a 36-hour sprint<br>
 ▸ **Top 30** · **CaseBlitz 2026** · Concetto '26, IIT (ISM) Dhanbad <br>
 ▸ **Supercontributor** · **Hacktoberfest 2025** · merged PRs to DevUI and Profocto<br>
-▸ **Shipped** · **[Stikkle](https://github.com/nios-x/Stikkle)** · WeMakeDevs Hackathon · AI engineering-intelligence layer for repos, PRs, issues and developer activity<br>
+▸ **Shipped** · **[Stikkle](https://github.com/nios-x/Stikkle)** · WeMakeDevs Hackathon · AI intelligence layer for repos, PRs, issues and developer activity<br>
 ▸ **Cohort 2** · **H.E.R. DAO Rust School** · June – August 2026<br>
 ▸ **Creator** · **[Drast](https://github.com/nios-x/drast)**· Highly Efficient Database and Key value pair written in Rust. <br>
 
