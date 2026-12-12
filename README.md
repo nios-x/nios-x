@@ -34,6 +34,7 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Supercontributor** · **Hacktoberfest 2025** · merged PRs to DevUI and Profocto<br>
 ▸ **Shipped** · **[Stikkle](https://github.com/nios-x/Stikkle)** · WeMakeDevs Hackathon · AI engineering-intelligence layer for repos, PRs, issues and developer activity<br>
 ▸ **Cohort 2** · **H.E.R. DAO Rust School** · June – August 2026<br>
+▸ **Drast** · **[Drast]([https://github.com/nios-x/drast](https://github.com/nios-x/drast)**· Highly Efficient Database and Memory written in Rust. <br>
 
 <br clear="right" />
 <img width="100%" alt="deep reef, in ascii" src="https://github.com/user-attachments/assets/2f2a2610-2301-4394-ba07-7b56bcd02acc" />
