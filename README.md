@@ -20,6 +20,7 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Software Engineer Intern** · **[Ringthree](https://ringthree.ai/)** · October 2026 – Present · AI voice-agent platform: Node.js runtime, infrastructure, security & CI<br>
 ▸ **Creator & Builder** · **[Rwaft](https://rwaft.live/)** · AI app builder that turns ideas into live, deployable websites<br>
 ▸ **Creator** · **[Orza](https://orza.rwaft.live/)** · component library powering Rwaft<br>
+▸ **Creator** · **[Drast](https://github.com/nios-x/drast)**· Highly Efficient Database and Key value pair written in Rust. <br>
 ▸ **Open Source Contributor** · **[OWASP](https://github.com/OWASP)** · **[25 merged pull requests](https://github.com/search?q=author%3Anios-x+org%3AOWASP+is%3Apr+is%3Amerged&type=pullrequests)** · [CTF-in-a-Box](https://github.com/OWASP/owasp-ctf-in-a-box) (15), [cve-lite-cli](https://github.com/OWASP/cve-lite-cli) (7), [Nest](https://github.com/OWASP/Nest) (3)<br>
 ▸ **Software Development Engineer Intern** · **[CNEAR](https://cnear.ai/)** · January – April 2026 · production engineering and application development<br>
 ▸ **Full Stack Developer Intern** · **WebSpace IN** · June – December 2025 · shipped full-stack web apps across frontend and backend<br>
@@ -34,7 +35,6 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Finalist** · **Innovate-A-Thon 3.0** · BIT Mesra × Coinbase · East Asia's Biggest Web3 Hackathon<br>
 ▸ **Shipped** · **[Stikkle](https://github.com/nios-x/Stikkle)** · WeMakeDevs Hackathon · AI intelligence layer for repos, PRs, issues and developer activity<br>
 ▸ **Cohort 2** · **H.E.R. DAO Rust School** · June – August 2026<br>
-▸ **Creator** · **[Drast](https://github.com/nios-x/drast)**· Highly Efficient Database and Key value pair written in Rust. <br>
 
 <br clear="right" />
 <img width="100%" alt="deep reef, in ascii" src="https://github.com/user-attachments/assets/2f2a2610-2301-4394-ba07-7b56bcd02acc" />
