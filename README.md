@@ -23,7 +23,7 @@ I build **production systems, distributed infrastructure, AI-native products, an
 ▸ **Open Source Contributor** · **[OWASP](https://github.com/OWASP)** · **[25 merged pull requests](https://github.com/search?q=author%3Anios-x+org%3AOWASP+is%3Apr+is%3Amerged&type=pullrequests)** · [CTF-in-a-Box](https://github.com/OWASP/owasp-ctf-in-a-box) (15), [cve-lite-cli](https://github.com/OWASP/cve-lite-cli) (7), [Nest](https://github.com/OWASP/Nest) (3)<br>
 ▸ **Software Development Engineer Intern** · **[CNEAR](https://cnear.ai/)** · January – April 2026 · production engineering and application development<br>
 ▸ **Full Stack Developer Intern** · **WebSpace IN** · June – December 2025 · shipped full-stack web apps across frontend and backend<br>
-▸ **Winner** · **Design Decode '26** · Cyber Labs, IIT (ISM) Dhanbad · UI/UX redesign challenge, solved in Figma in 120 minutes<br>
+▸ **Winner** · **Design Decode '26** · Cyber Labs, IIT (ISM) Dhanbad · UI/UX redesign <br>
 ▸ **Winner** · **CodeQuest 2026** · SBU Coding Club · 1st problem-solving rounds<br>
 ▸ **3rd Place** · **Ideathon 2026** · IIC, Sarala Birla University · top 3 of 77 teams<br>
 <img align="right" width="270" src="https://count.getloli.com/@:nios-x" alt="Profile views" />
