@@ -45,7 +45,6 @@ I build **production systems, distributed infrastructure, AI-native products, an
   </a> -->
 </p>
 <p align="center">
-  <strong><em>"Do so much work that it would be unreasonable 
-  for you to not be successful."</em></strong>
-  <sub>— ALEX HORMOZI</sub>
+  <strong><em>“Death can have me when it earns me.”</em></strong>
+  <sub>— KRATOS</sub>
 </p>
