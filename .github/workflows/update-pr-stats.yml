@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Refresh merged PR counts
+      - name: Refresh merged and open PR counts
         run: node .github/scripts/update-pr-stats.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
